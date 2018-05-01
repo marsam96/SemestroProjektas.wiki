@@ -27,7 +27,7 @@ Vartotojas puslapio meniu juostoje galės matyti šias skiltis:
 
 Taip pat pasidomėjome kitu tinklapiu, kuris gali atlikti panašias funkcijas – „Facebook“. Mūsų tinklapis nuo „Facebook“ išsiskiria tuo, kad jis ne tik palengvina draugų (žaidėjų) paiešką ir bendravimą (nereikia ieškoti draugų (žaidėjų) tarp daugybės grupių „Facebook“: viskas bus vienoje skiltyje), bet ir suteikia naujų galimybių, tokių kaip patogus turnyrų organizavimas.
 
-# Reikalavimai projektruojamai sistemai
+# Reikalavimai projektuojamai sistemai
 Funkciniai:
 1. Vartotojas galės ieškoti žaidimų partnerių pagal veiklą, vardą, laiką, vietą, trūkstamų žmonių skaičių, kontaktus (telefonas, „Messenger“ ir t.t.).
 2. Vartotojas galės peržiūrėti informaciją apie žaidimų turnyrus: datą, laiką, rezultatus, prizus.
@@ -66,7 +66,7 @@ Norėdami įsitikinti ar programinė įranga atitinka konkrečius jai keliamus r
 * Turnyro anketos išvaizda klientui ir kūrėjui
 ![Turnyro anketos išvaizda klientui ir kūrėjui](https://lh3.googleusercontent.com/H-4-HjLphcGFDmsJ3S6GhkbydoI1o9eXK8KegLkr-bxuTERQuIkcLpfkPBbtW0LtxnycGvPeYRkl5_I0o2b8TYVSfVCTdLYkdZzGQAoWu4HUWjxI9sFbiJ6gfsw6TMbofkcWFreHMxcULkqgW8Hg4vs12r_cPrsBJwaNpPUB62G0rd6OxiD-20WVLOLxhRrS9i3CeQ8IPbbPuTuzfMz5BjrXbEgQGp9AatMvb0Af2Malc89wT8dxgVeIZB8gWrOpBZKJs2kNoM-dbkDoGJzX8i9_ehpQuSSY4f67jJCZuReWqGbs75UzAHk5TNpdbqD0J30wmR5oe5aGMtghU90K909xjIALXi305WmqEBhrrxqqn47ZvHadwogxmp_uUMIBR0OH4jNf9uZeQnzCLCec3L2jLTMs5Xb_IFAK9CtS73S8wyDWNAPOixqkEby_xYdD80RjzkMUMM7QnrYXSrv9jJhWb56ykfNViM3U-GOe_Gv0gf5f60orRTVqxOzFTYV2TXHjP2EtO7xwQCP3xqPpTS6eAx-i7gJnHu4do79uBJbPgxoY_sngnr4KdEb3r61a29VDNpNcosHW4V92AI9oObJgDBrnNqnvvqmqOW76AFmW3AgvVvh6JJ1YB8A1Uzk8o9FPTLxHPAhC8EBAEZXvIjhgiQke6HBy=w709-h138-no)
 
-* Turnyro žaidėjų priemimas organizatoriui
+* Turnyro žaidėjų priėmimas organizatoriui
 ![Turnyro žaidėjų priemimas organizatoriui](https://lh3.googleusercontent.com/4XKBkvckyqjPzQUaQ9XFdhX1_y8U_x-wE8JBvr1rXMhRQdAzMxL3XNimjVZGUrKNIhHbQPmCn-89kRpyBa-oTjNVP0_tFSMdTFMxIBoLS1kWP0AfSCMTcusxtXMeNHKs6QAwziZ5fH7ON6Gx9588dBxah064wI0EM05O5zHAb0nAElEm5eku-MohcrapaBuYsRW6M7dT4qVejVyFwCoOwydGpu5Wajk5XKwtXpb5zHyZ3VxcPpA_MoFrcgMM9z93Y-zQV76cegaES9I4Hg6VNrprVG60Qjrnck94OBKMfdsht467ydMBNNIfnZYIfOvQ5tC8_nC94t4oqX8h3hJ-O9UIXU6qr_YEzal6v4sYiYgHcs_sm-OqMJh2uW_xTsW5KDa7HfVyGlPgpfYN9Pjv2632xlm4dQDofrX8cEaHuooBUhlWos_L6jMHmgwdCPZSeikwLip9-dIdwXK3AhvOIju186MobOZyG5JGCUOtaIKkeskVFqy7MH0J_NS8ssNjo4AUcD2sQ7q1p7boZ6RTTjiGeozvrpUyO4jpAhX7HdEXiFW6CH64Z_HbQuBkzyxrCjMhWnQ_RTWu126Pmb_RuCBLBMgIVc6E30Mzh5rQ5Gt_6zzp5LN3xHydJJ97CRtcwRK2-xLLGJUJrslQrsQHKzTEHezBr0F2=w619-h127-no)
 
 Įėjus į svetainę vartotojas viršutinėja juostoja matys Prisijungimo/Registravimosi funkcija, taip pat „Noriu bet neturiu su kuo“, Turnyru, bei skelbimu funkcijas. Varototojui prisijungus ir paspaudžius ant „Noriu bet neturiu su kuo“ funkcijos galės surasti užsiemimą arbą pats sukurti jį. Jei vartotojas sukūrė užsiemimo užklausą, jam atsiras kitas langas, kur galės priiminėti narius, bei atšaukti užklausą. Turnyrų skiltyje privilegijuotas asmuo galės sukurti, modifikuoti, ištrinti turnyrą, o kiti asmenys ar grupės galės užsiregistruoti jame. Taip pat vartotojai galės kurti ir matyti skelbimus įvairaus tipo, kurie galios pasirinktą laiką iki 7 dienų.
