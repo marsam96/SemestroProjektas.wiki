@@ -7,7 +7,7 @@ Aldas
 Marius
 Andrius
 
-# Idėjos aprašas (užduoties analizė)
+# Užduoties analizė
 Pagrindinė tinklapio paskirtis – padėti vartotojui susirasti žaidimo partnerį arba prisijungti prie kitų organizuojamų žaidimų ir palengvinti turnyrų organizavimą. Sistema sudaryta iš duomenų bazės (kurioje bus talpinama visa informacija) ir internetinio puslapio. Duomenų bazė ir puslapis apjungiami į visumą.
 
 Vartotojas puslapio meniu juostoje galės matyti šias skiltis:
