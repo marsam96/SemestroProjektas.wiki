@@ -2,10 +2,19 @@
 Čia bus rašoma svarbiausia informacija.
 
 # Užregistruota komanda LAMA GitHub aplinkoje:
-Linas
-Aldas
-Marius
-Andrius
+* Linas
+* Aldas
+* Marius
+* Andrius
+
+# Įvadas
+**Projekto tikslas** – įsisavinti sistemų kūrimą taikant „krioklio“ metodikos ypatybes ir taikant šią metodiką realizuoti funkcionuojančią sistemą. Nusprendėme kurti tinklapį, kuriame būtų galima ieškoti žaidimų partnerių, peržiūrėti ir organizuoti žaidimų turnyrus, peržiūrėti ir kurti skelbimus.
+
+**Pagrindiniai iškelti reikalavimai:**
+1. Kūrimo procesas turi būti organizuojamas taikant „krioklio“ metodiką.
+2. Kiekvienam projektavimo etapui iškeliamas konkretus tikslas.
+3. Sistema turi išpildyti iškeltus funkcinius ir nefunkcinius reikalavimus.
+4. Sistema turi būti dokumentuota.
 
 # Užduoties analizė
 Pagrindinė tinklapio paskirtis – padėti vartotojui susirasti žaidimo partnerį arba prisijungti prie kitų organizuojamų žaidimų ir palengvinti turnyrų organizavimą. Sistema sudaryta iš duomenų bazės (kurioje bus talpinama visa informacija) ir internetinio puslapio. Duomenų bazė ir puslapis apjungiami į visumą.
